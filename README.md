@@ -2,7 +2,7 @@
 
 Falling-blocks game for Helwan Linux (pygame, no extra assets).
 
-Run: `python3 game/main.py` (needs `python-pygame`; optional `python-arabic-reshaper` + `python-bidi` for the Arabic UI)
+Run: `python3 hel-block-game/main.py` (needs `python-pygame`; optional `python-arabic-reshaper` + `python-bidi` for the Arabic UI)
 
 Highlights: SRS rotation with wall kicks, DAS/ARR, lock delay, 7-bag, hold, 5 next, ghost,
 T-Spin / Back-to-Back / Combo / Perfect Clear scoring, OVERDRIVE meter (slow-mo + x2 score),
